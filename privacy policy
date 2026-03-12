@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Open Claw Personal Trainer</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #111;
+    }
+    h1, h2 { line-height: 1.25; }
+    .muted { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for Open Claw Personal Trainer</h1>
+  <p class="muted">Effective date: March 12, 2026</p>
+
+  <p>
+    Open Claw Personal Trainer is a personal-use fitness and recovery assistant
+    operated by the user for their own health coaching workflows.
+  </p>
+
+  <p>
+    This application may connect to WHOOP through OAuth to access selected
+    health and fitness data, including recovery, sleep, strain, workout, profile,
+    and body measurement data, only as authorized by the user.
+  </p>
+
+  <p>
+    This data is used solely to generate personalized daily workout, recovery,
+    and nutrition guidance inside the user’s local Open Claw environment.
+  </p>
+
+  <p>
+    Data is not sold or shared with third parties for advertising. Data is stored
+    only in the systems and files controlled by the user unless the user explicitly
+    configures additional services.
+  </p>
+
+  <p>
+    The user may revoke WHOOP access at any time through the WHOOP app or by
+    removing the integration from their local environment.
+  </p>
+
+  <h2>Contact</h2>
+  <p>YOUR_EMAIL@example.com</p>
+</body>
+</html>
